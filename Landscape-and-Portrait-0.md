@@ -1,8 +1,8 @@
 // https://www.youtube.com/watch?v=Msp7Fmu9Fqo
 
-import UIKit
+    import UIKit
 
-class MainViewController: UIViewController {
+      class MainViewController: UIViewController {
     let topHalfView: UIView = {
         let view = UIView()
         //        view.backgroundColor = .red
